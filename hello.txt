@@ -1,0 +1,3 @@
+halo,ini latihan devops pertama saya.
+
+saya calon Devops engineer.
